@@ -9,7 +9,6 @@
 - Custom **Bottom Navigation** and auto-slide banner with **ViewPager2 + DotsIndicator**
 - Clean and modern UI following **Material Design** guidelines
 
----
 
 ## Tech Stack
 - **Language:** Kotlin
