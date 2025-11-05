@@ -1,14 +1,3 @@
-# Technology Store (Kotlin, MVVM)
-
-
-## Features
-- Login, Sign up, and Password Recovery with **Firebase Auth**
-- Store and manage User, Product, Address, and Voucher data with **Firebase Realtime Database (CRUD)**
-- Display product images using **Glide**
-- Save user session and offline cart data using **SharedPreferences**
-- Custom **Bottom Navigation** and auto-slide banner with **ViewPager2 + DotsIndicator**
-- Clean and modern UI following **Material Design** guidelines
-
 
 ## Tech Stack
 - **Language:** Kotlin
@@ -18,7 +7,6 @@
 - **Storage:** SharedPreferences
 - **Image Loading:** Glide
 - **UI Components:** ViewPager2, RecyclerView, BottomNavigationView
-
 
 ## Screenshots
 
