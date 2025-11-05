@@ -1,9 +1,5 @@
 # Technology Store (Kotlin, MVVM)
 
-A simple Android e-commerce app built with **Kotlin** using the **MVVM architecture**.  
-This project focuses on applying Firebase services, data persistence, and clean UI design.
-
----
 
 ## Features
 - Login, Sign up, and Password Recovery with **Firebase Auth**
@@ -24,7 +20,6 @@ This project focuses on applying Firebase services, data persistence, and clean 
 - **Image Loading:** Glide
 - **UI Components:** ViewPager2, RecyclerView, BottomNavigationView
 
----
 
 ## Screenshots
 
@@ -40,4 +35,17 @@ This project focuses on applying Firebase services, data persistence, and clean 
    <img src="images/img_3.png" width="250"/>
    <img src="images/img_4.png" width="250"/>
    <img src="images/img_5.png" width="250"/>
+</p>
+
+### Cart
+<p align="center">
+   <img src="images/img_6.png" width="250"/>
+   <img src="images/img_7.png" width="250"/>
+   <img src="images/img_10.png" width="250"/>
+</p>
+
+###  Update Address & New Address
+<p align="center">
+   <img src="images/img_8.png" width="250"/>
+   <img src="images/img_9.png" width="250"/>
 </p>
