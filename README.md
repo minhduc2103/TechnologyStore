@@ -1,11 +1,11 @@
-# 🛒 Technology Store (Kotlin, MVVM)
+# Technology Store (Kotlin, MVVM)
 
 A simple Android e-commerce app built with **Kotlin** using the **MVVM architecture**.  
 This project focuses on applying Firebase services, data persistence, and clean UI design.
 
 ---
 
-## ✨ Features
+## Features
 - Login, Sign up, and Password Recovery with **Firebase Auth**
 - Store and manage User, Product, Address, and Voucher data with **Firebase Realtime Database (CRUD)**
 - Display product images using **Glide**
@@ -15,7 +15,7 @@ This project focuses on applying Firebase services, data persistence, and clean 
 
 ---
 
-## 🧱 Tech Stack
+## Tech Stack
 - **Language:** Kotlin
 - **Architecture:** MVVM
 - **Database:** Firebase Realtime Database
@@ -26,11 +26,18 @@ This project focuses on applying Firebase services, data persistence, and clean 
 
 ---
 
-## 📱 Screenshots
+## Screenshots
 
-### 🏠 Intro & Authentication
+### Intro & Authentication
 <p align="center">
-   <img src="images/img.png" alt="Home Screen 1" width="250"/>
-   <img src="images/img_1.png" alt="Home Screen 2" width="250"/>
-   <img src="images/img_2.png" alt="Home Screen 2" width="250"/>
+   <img src="images/img.png" width="250"/>
+   <img src="images/img_1.png" width="250"/>
+   <img src="images/img_2.png" width="250"/>
+</p>
+
+### Home & Detail
+<p align="center">
+   <img src="images/img_3.png" width="250"/>
+   <img src="images/img_4.png" width="250"/>
+   <img src="images/img_5.png" width="250"/>
 </p>
