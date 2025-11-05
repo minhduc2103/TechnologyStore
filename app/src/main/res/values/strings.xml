@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Tech Shop</string>
+    <string name="intro_title">Chào mừng đến với <font color="#39c7a5">Cửa hàng số</font> và <font color="#39c7a5">Cổng kết nối</font> đến công nghệ mới nhất</string>
+    <string name="intro_sub_title">
+Đăng nhập để khám phá hàng loạt sản phẩm công nghệ tiên tiến.\nChưa có tài khoản?\nHãy đăng ký ngay để tận hưởng trải nghiệm mua sắm an toàn và tiện lợi.
+</string>
+    <string name="let_s_get_started">Bắt đầu ngay</string>
+    <string name="signing">Đã có tài khoản? <font color="#39c7a5">Đăng nhập</font></string>
+    <string name="cart">Giỏ Hàng</string>
+    <string name="my_oder">Lịch Sử</string>
+    <string name="profile">Tài Khoản</string>
+    <string name="explorer">Khám Phá</string>
+    <string name="buy_now">Mua ngay</string>
+    <string name="my_cart">Giỏ Hàng</string>
+    <string name="payment_method">Phương thức thanh toán</string>
+    <string name="sign_up">Đăng ký</string>
+    <string name="password">Mật khẩu</string>
+    <string name="name_signup">Tên đăng nhập</string>
+    <string name="email">Email</string>
+    <string name="signup_title">Đăng Ký</string>
+    <string name="already_an_account">Đã có tài khoản?<font color="#39c7a5"> Đăng nhập </font></string>
+    <string name="login">Đăng nhập</string>
+    <string name="not_yet_account">Chưa có tài khoản? <font color="#39c7a5"> Đăng ký </font></string>
+    <string name="name">Tên người dùng</string>
+
+
+</resources>

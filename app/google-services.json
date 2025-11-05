@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "131063128619",
+    "firebase_url": "https://technologystore-6a6a1-default-rtdb.firebaseio.com",
+    "project_id": "technologystore-6a6a1",
+    "storage_bucket": "technologystore-6a6a1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131063128619:android:0c5dc8d726dd139a9a806e",
+        "android_client_info": {
+          "package_name": "com.example.technologystore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrH0uRKDVaiWGDgz5-MRzR40v-lWTJaH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
